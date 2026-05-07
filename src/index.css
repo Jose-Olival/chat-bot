@@ -1,0 +1,15 @@
+:root {
+  --primario-700: #0b5b41;
+  --primario-500: #17B683;
+  --primario-300: #a2e1cd;
+
+  --secondario-700: #340948;
+  --secondario-500: #8317B6;
+  --secondario-300: #c18bda;
+
+  --blanco: #F7E7EC;
+  --negro: #120207;
+
+  --text-size: clamp(1rem, 2.2dwv, 1.5rem);
+  --tittle-size: clamp(2rem, 4.4dwv, 3rem);
+}
