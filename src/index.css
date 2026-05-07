@@ -1,3 +1,5 @@
+@import url('./fonts.css');
+
 :root {
   --primario-700: #0b5b41;
   --primario-500: #17B683;
@@ -6,10 +8,30 @@
   --secondario-700: #340948;
   --secondario-500: #8317B6;
   --secondario-300: #c18bda;
+  --uwu: hsl(240, 4%, 5%);
 
-  --blanco: #F7E7EC;
-  --negro: #120207;
+  --blanco: hsl(341, 20%, 94%);
+  --negro: hsl(341, 25%, 6%);
 
-  --text-size: clamp(1rem, 2.2dwv, 1.5rem);
-  --tittle-size: clamp(2rem, 4.4dwv, 3rem);
+  --text-size: clamp(1rem, 2.2dvw, 1.5rem);
+  --tittle-size: clamp(2rem, 4.4dvw, 3rem);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: 'Montserrat';
+  font-size: var(--text-size);
+}
+
+h1, h2, h3 {
+  font-size: var(--tittle-size);
+}
+
+h1, h2, h3, p, input, button {
+  color: var(--blanco);
+}
+
+body {
+  background-color: var(--negro);
 }
