@@ -8,30 +8,110 @@
   --secondario-700: #340948;
   --secondario-500: #8317B6;
   --secondario-300: #c18bda;
-  --uwu: hsl(240, 4%, 5%);
 
-  --blanco: hsl(341, 20%, 94%);
-  --negro: hsl(341, 25%, 6%);
+  --neutral--100: #eef1f1;
+  --neutral--700: hsl(191, 2%, 15%);
+  --neutral--800: hsl(191, 5%, 12%);
+  --neutral--900: hsl(191, 30%, 2%);
 
-  --text-size: clamp(1rem, 2.2dvw, 1.5rem);
-  --tittle-size: clamp(2rem, 4.4dvw, 3rem);
+  --highlight: #eef1f120;
+
+  --text-size: clamp(1rem, 2.5dvw, 2rem);
+  --tittle-size: clamp(2rem, 5.5dvw, 3rem);
 }
 
 * {
+  box-sizing: border-box;
   padding: 0;
   margin: 0;
   font-family: 'Montserrat';
-  font-size: var(--text-size);
-}
-
-h1, h2, h3 {
-  font-size: var(--tittle-size);
 }
 
 h1, h2, h3, p, input, button {
-  color: var(--blanco);
+  color: var(--neutral--100);
+}
+
+h1 {
+  font-size: var(--tittle-size);
 }
 
 body {
-  background-color: var(--negro);
+  background-color: var(--neutral--900);
+}
+
+main {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5dvh;
+}
+
+svg {
+  width: 1.2em;
+}
+
+.title-cont {
+  font-size: var(--tittle-size);
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.title-cont svg{
+  fill: var(--primario-500);
+  width: 2em;
+}
+
+form {
+  position: relative;
+  font-size: var(--text-size);
+  width: clamp(300px, 80%, 600px);
+  /* height: 5em; */
+  padding: .8em;
+  background-color: var(--neutral--700);
+  border: 1px solid var(--highlight);
+  border-radius: 1em;
+}
+
+.send-btn {
+  font-size: var(--text-size);
+  width: 1.7em;
+  height: 1.7em;
+  display: grid;
+  place-content: center;
+  background-color: var(--primario-500);
+  border: none;
+  border-radius: 50%;
+}
+
+.send-btn svg {
+  stroke-width: 2px;
+}
+
+textarea{
+  width: 100%;
+  field-sizing: content;
+  max-height: 12em;
+  background-color: transparent;
+  color: var(--neutral--100);
+  font-size: var(--text-size);
+  border: none;
+  outline: none;
+  resize: none;
+  margin-bottom: .5em;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neutral--800);
+  border-radius: 1em;
 }

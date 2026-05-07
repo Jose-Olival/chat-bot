@@ -1,16 +1,19 @@
+import { Icons } from "./componets/Icons"
+
 function App() {
 
   return (
     <main>
-      <div>
-        <h1>Empeiza a chatear</h1>
+      <div className="title-cont">
+        <Icons icon='bot' />
+        <h1>Empieza a chatear</h1>
       </div>
-      <div>
-        <form>
-          <input type="text" />
-          <button type='submit'>{'=>'}</button>
-        </form>
-      </div>
+      <form className="chat-box">
+        <textarea type="text" placeholder="Envia un mensaje"/>
+        <button type='submit' className="send-btn">
+          <Icons icon='arrow-up' />
+        </button>
+      </form>
     </main>
   )
 }
