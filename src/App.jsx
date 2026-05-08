@@ -7,7 +7,7 @@ function App() {
   const handleSubmit = (event) => {
     event.preventDefault()
     const textarea = document.getElementById('msg-box')
-    const content = textarea.value
+    const content = textarea.value.trim()
     if (content) {
       addMessage('user', content)
       textarea.value = ''
