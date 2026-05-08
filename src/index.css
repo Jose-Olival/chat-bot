@@ -25,6 +25,7 @@
   padding: 0;
   margin: 0;
   font-family: 'Montserrat';
+  scroll-behavior: smooth;
 }
 
 h1, h2, h3, p, input, button {
@@ -45,7 +46,6 @@ main {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 5dvh;
 }
 
 svg {
@@ -68,11 +68,25 @@ form {
   position: relative;
   font-size: var(--text-size);
   width: clamp(300px, 80%, 600px);
-  /* height: 5em; */
   padding: .8em;
   background-color: var(--neutral--700);
   border: 1px solid var(--highlight);
   border-radius: 1em;
+}
+  
+.chat-bar {
+  margin-top: 5dvh;
+}
+
+.chat-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1em;
+}
+
+.chat-bar textarea {
+  width: 90%;
+  margin: 0;
 }
 
 .send-btn {
@@ -101,6 +115,37 @@ textarea{
   outline: none;
   resize: none;
   margin-bottom: .5em;
+}
+
+.messages-cont {
+  font-size: var(--text-size);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: .9em;
+  padding: 1em .9em;
+  list-style: none;
+}
+
+.msg {
+  font-size: .9em;
+  background-color: var(--neutral--700);
+  color: var(--neutral--100);
+  padding: .5em;
+  border-radius: .7em;
+  max-width: 70%; 
+  text-wrap: pretty;
+  word-wrap: break-word; 
+  overflow-wrap: break-word; 
+  white-space: normal; 
+  word-break: break-word;
+}
+
+.user {
+  align-self: end;
+  background-color: var(--primario-700);
 }
 
 ::-webkit-scrollbar {

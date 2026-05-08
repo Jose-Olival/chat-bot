@@ -7,7 +7,7 @@ function App() {
   const handleSubmit = (event) => {
     event.preventDefault()
     const textarea = document.getElementById('msg-box')
-    const content = textarea.value.trim()
+    const content = textarea.value
     if (content) {
       addMessage('user', content)
       textarea.value = ''
@@ -18,9 +18,9 @@ function App() {
     <main>
       {
         messages.length > 0  ? 
-        <ul className="messge-cont">
+        <ul className="messages-cont">
           {messages.map((msg, index) => {
-            const className =  msg.autor === 'user' ? 'bot' : ''
+            const className =  msg.autor === 'user' ? 'user' : ''
           
             return (
               <li
@@ -38,7 +38,7 @@ function App() {
           <h1>Empieza a chatear</h1>
         </div>
       }
-      <form onSubmit={handleSubmit} className="chat-box">
+      <form onSubmit={handleSubmit} className={messages.length > 0 ? 'chat-bar' : 'chat-box'}>
         <textarea id="msg-box" type="text" placeholder="Envia un mensaje"/>
         <button type='submit' className="send-btn">
           <Icons icon='arrow-up' />
